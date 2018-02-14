@@ -17,4 +17,16 @@
 ![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex2/master/img/tutorial/8.png)
 
 ### MODELLAZIONE DEL CHIODO 101350
-#1 Creo un cilindro 
+#1 Creo un cilindro con 8 facce
+![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex2/5f5137a471afeca1fbbe12fbb1c89fb1c8a47ef1/img/tutorial/1a.png)
+#2 Avvicino i due loop agli estremi del cilindro 
+![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex2/5f5137a471afeca1fbbe12fbb1c89fb1c8a47ef1/img/tutorial/2a.png)
+#3 Seleziono gli Edge della faccia superiore e con Scale scalo stringendo l'ottagono rispetto al corpo
+![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex2/5f5137a471afeca1fbbe12fbb1c89fb1c8a47ef1/img/tutorial/3a.png)
+#4 Seleziono gli Edge delle due facce alle estremità e dei due loop vicini agli estremi e aumento il Crease a 1
+![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex2/5f5137a471afeca1fbbe12fbb1c89fb1c8a47ef1/img/tutorial/4a.png)
+
+
+
+
+
